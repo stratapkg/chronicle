@@ -1,0 +1,32 @@
+{
+	"name": "@stratapkg/chronicle",
+	"module": "lib/index.ts",
+	"version": "0.0.1",
+	"description": "Audit log extension for Prisma — before/after snapshots and actor metadata",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/stratapkg/chronicle"
+	},
+	"license": "MIT",
+	"author": {
+		"email": "ShahTheShah@ya.ru",
+		"name": "@naylour",
+		"url": "https://github.com/naylour"
+	},
+	"keywords": [
+		"prisma",
+		"audit",
+		"logging",
+		"typescript",
+		"bun",
+		"compliance",
+		"stratapkg"
+	],
+	"type": "module",
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	}
+}
